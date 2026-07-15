@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Happy 28th Birthday Alagii 🎉</title>
+  <title>Happy Birthday Alagii 🎉</title>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght=0,400;0,700;0,900;1,400;1,700&family=DM+Sans:wght=300;400;500&display=swap" rel="stylesheet"/>
   <style>
     *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
@@ -24,80 +24,7 @@
       font-family: 'DM Sans', sans-serif;
       overflow-x: hidden;
       min-height: 100vh;
-    }
-
-    /* ── CUSTOM PASSWORD SCREEN (REPLACES BROKEN PROMPT) ── */
-    #gatekeeper-overlay {
-      position: fixed;
-      inset: 0;
-      background: #06020a;
-      z-index: 9999;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      flex-direction: column;
-      padding: 2rem;
-      transition: opacity 0.5s ease, transform 0.5s ease;
-    }
-    .gatekeeper-box {
-      background: linear-gradient(135deg, #1f0d3d, #0e051b);
-      border: 1px solid rgba(245,200,66,0.3);
-      border-radius: 28px;
-      padding: 3rem;
-      max-width: 420px;
-      width: 100%;
-      text-align: center;
-      box-shadow: 0 25px 60px rgba(0,0,0,0.8);
-    }
-    .gate-title {
-      font-family: 'Playfair Display', serif;
-      font-size: 1.8rem;
-      color: var(--gold);
-      margin-bottom: 0.5rem;
-    }
-    .gate-sub {
-      font-size: 0.85rem;
-      color: rgba(255, 248, 236, 0.6);
-      margin-bottom: 2rem;
-      letter-spacing: 0.05em;
-    }
-    .gate-input {
-      width: 100%;
-      padding: 1rem;
-      border-radius: 50px;
-      border: 1px solid rgba(245,200,66,0.3);
-      background: rgba(255,255,255,0.05);
-      color: var(--cream);
-      font-size: 1rem;
-      text-align: center;
-      margin-bottom: 1.5rem;
-      outline: none;
-      transition: border-color 0.3s;
-    }
-    .gate-input:focus {
-      border-color: var(--rose);
-    }
-    .gate-btn {
-      width: 100%;
-      padding: 1rem;
-      border-radius: 50px;
-      border: none;
-      background: linear-gradient(135deg, var(--gold), var(--rose));
-      color: #06020a;
-      font-weight: 700;
-      font-size: 1rem;
-      cursor: pointer;
-      transition: transform 0.2s, box-shadow 0.2s;
-    }
-    .gate-btn:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 10px 20px rgba(245,200,66,0.3);
-    }
-    .gate-error {
-      color: #ff4a4a;
-      font-size: 0.85rem;
-      margin-top: 1rem;
-      display: none;
+      display: none; /* Hidden until password verification */
     }
 
     /* ── SINGLE PANEL CLEAN BACKGROUND ── */
@@ -108,7 +35,7 @@
       pointer-events: none;
       width: 100%;
       height: 100vh;
-      opacity: 0.45;
+      opacity: 0.45; /* Slightly increased for a clearer, more vibrant look */
       filter: saturate(1.05) contrast(1.02);
     }
     
@@ -130,6 +57,7 @@
       position: fixed;
       inset: 0;
       z-index: 1;
+      /* Balanced premium gradient overlay for high text contrast without blurring the photo */
       background: linear-gradient(to bottom, rgba(6,2,10,0.4) 0%, rgba(6,2,10,0.75) 50%, rgba(6,2,10,0.5) 100%);
       pointer-events: none;
     }
@@ -495,7 +423,7 @@
       border: 1px solid rgba(245,200,66,0.3);
       border-radius: 28px;
       padding: 3rem;
-      max-width: 480px;
+      max-width: 460px;
       text-align: center;
       box-shadow: 0 35px 80px rgba(0,0,0,0.6);
       animation: popIn 0.4s cubic-bezier(0.34,1.56,0.64,1);
@@ -531,16 +459,6 @@
 </head>
 <body>
 
-  <div id="gatekeeper-overlay">
-    <div class="gatekeeper-box">
-      <div class="gate-title">Enter Passcode</div>
-      <div class="gate-sub">To view Alagii's Birthday Celebration</div>
-      <input type="password" id="password-input" class="gate-input" placeholder="••••••••" autofocus />
-      <button class="gate-btn" onclick="verifyPassword()">Unlock Celebration ✨</button>
-      <div id="gate-error" class="gate-error">Incorrect password. Please try again!</div>
-    </div>
-  </div>
-
   <div class="bg-photo-wrap">
     <div class="bg-panel-single"></div>
   </div>
@@ -553,9 +471,9 @@
 
   <section class="hero">
     <div class="cake-wrap" onclick="handleInteractiveTrigger()">🎂</div>
-    <p class="hero-label">Cheers to 28 beautiful years</p>
+    <p class="hero-label">Cheers to another beautiful year</p>
     <h1 class="hero-name" id="display-name">Alagii</h1>
-    <p class="hero-sub">Empowered, gorgeous, and carving her own perfect path.</p>
+    <p class="hero-sub">Wishing you a wonderful day filled with joy & laughter.</p>
     <div class="scroll-hint">
       <span>Scroll Down</span>
       <div class="arrow"></div>
@@ -565,23 +483,23 @@
   <div class="divider">✦ ✦ ✦</div>
 
   <section class="wishes">
-    <p class="section-eyebrow">A Note of Strength & Grace</p>
-    <h2 class="section-title">Happy 28th Birthday</h2>
+    <p class="section-eyebrow">From the Heart</p>
+    <h2 class="section-title">Special Birthday Wishes</h2>
     
     <div class="wish-card">
-      <p class="wish-text">"At 28, life isn't about rushing to meet a standard script or societal expectations. You are blooming beautifully on your own timeline. Let this year be a declaration of self-love, joy, and profound inner peace."</p>
+      <p class="wish-text">At 28, life isn't about rushing to meet a standard script or societal expectations. You are blooming beautifully on your own timeline. Let this year be a declaration of self-love, joy, and profound inner peace.</p>
     </div>
 
     <div class="wish-card">
-      <p class="wish-text">"To an incredible woman navigating every pressure, expectation, and challenge with unmatched poise: your worth is defined entirely by the fire in your soul, your soft heart, and your dreams—never by a relationship status. Keep standing tall."</p>
+      <p class="wish-text">To an incredible woman navigating every pressure, expectation, and challenge with unmatched poise: your worth is defined entirely by the fire in your soul, your soft heart, and your dreams—never by a relationship status. Keep standing tall..</p>
     </div>
   </section>
 
   <section class="balloons">
     <div class="balloon" style="--sd: 2.5s;" onclick="popBalloon(this, '🎈')">🎈</div>
-    <div class="balloon" style="--sd: 3.5s;" onclick="popBalloon(this, '👑')">👑</div>
-    <div class="balloon" style="--sd: 2.8s;" onclick="popBalloon(this, '💖')">💖</div>
-    <div class="balloon" style="--sd: 3.2s;" onclick="popBalloon(this, '✨')">✨</div>
+    <div class="balloon" style="--sd: 3.5s;" onclick="popBalloon(this, '✨')">🦄</div>
+    <div class="balloon" style="--sd: 2.8s;" onclick="popBalloon(this, '💖')">🎉</div>
+    <div class="balloon" style="--sd: 3.2s;" onclick="popBalloon(this, '🎁')">🥳</div>
   </section>
 
   <section class="counter-section">
@@ -604,7 +522,7 @@
       </div>
     </div>
 
-    <h2 class="finale-title">Own Your Journey</h2>
+    <h2 class="finale-title">Own Your Journey!</h2>
     <p class="finale-sub">Write this next chapter entirely on your terms.</p>
     <button class="cta-btn" id="celebrate-btn" onclick="triggerCelebration()" disabled>Waiting for the Big Day... ⏳</button>
   </section>
@@ -619,34 +537,20 @@
   </div>
 
   <script>
-    // ── SECURITY GATEWAY ENGINE ──
+    // ── SECURITY GATEWAY ──
     const CORRECT_PASSWORD = "Alagii@1607";
     let countdownFinished = false;
     
-    function verifyPassword() {
-      const userInput = document.getElementById('password-input').value;
-      const overlay = document.getElementById('gatekeeper-overlay');
-      const errorDiv = document.getElementById('gate-error');
-      
+    function checkGatekeeper() {
+      let userInput = prompt("Please enter the password to view Alagii's Birthday celebration:");
       if (userInput === CORRECT_PASSWORD) {
-        // Fade out overlay elegantly
-        overlay.style.opacity = '0';
-        overlay.style.transform = 'scale(1.05)';
-        setTimeout(() => {
-          overlay.style.display = 'none';
-        }, 500);
+        document.body.style.display = "block";
       } else {
-        errorDiv.style.display = 'block';
-        document.getElementById('password-input').value = '';
+        alert("Incorrect password. Please try again!");
+        window.location.reload();
       }
     }
-
-    // Support "Enter" key press to log in
-    document.getElementById('password-input').addEventListener('keypress', function(e) {
-      if (e.key === 'Enter') {
-        verifyPassword();
-      }
-    });
+    checkGatekeeper();
 
     // ── LOCAL AUDIO FILE HANDLER ──
     function playUploadedMusic() {
@@ -694,7 +598,7 @@
         if (countdownFinished) {
           triggerCelebration();
         } else {
-          showPopup('🎂', 'Make a Wish!', 'The candle has been blown successfully! Your special day is almost here—the celebration unlocks when the timer hits zero!');
+          showPopup('🎂', 'Make a Wish!', 'The candle has been blown successfully! The main celebration unlocks when the timer hits zero!');
         }
       }
     }
@@ -781,15 +685,7 @@
       createConfetti();
       if (!isCelebrating) { isCelebrating = true; updateConfetti(); }
       setTimeout(() => {
-        let msg = '';
-        if (gift === '👑') {
-          msg = 'Never let societal expectations dim your crown. You are the ruler of your own destiny!';
-        } else if (gift === '✨') {
-          msg = 'Your timeline is custom-made, magical, and entirely unique to you. Bloom on your own terms!';
-        } else {
-          msg = 'Unlocking a beautiful package of laughter, love, and sweet surprises just for you!';
-        }
-        showPopup(gift, 'Surprise unlocked!', msg);
+        showPopup(gift, 'Surprise unlocked!', 'You unlocked a bundle of pure happiness and good vibes for your special day!');
         element.remove();
       }, 300);
     }
@@ -805,7 +701,7 @@
       document.getElementById('popup').classList.remove('show');
     }
 
-    // ── TARGET COUNTDOWN TIME ENGINE (July 16, 2026) ──
+    // ── TARGET COUNTDOWN TIME ENGINE (May 22, 2026) ──
     const targetDate = new Date("July 16, 2026 00:00:00").getTime(); 
     const ctaButton = document.getElementById('celebrate-btn');
 
