@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Happy Birthday Sakthi 🎉</title>
+  <title>Happy Birthday Alagii 🎉</title>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght=0,400;0,700;0,900;1,400;1,700&family=DM+Sans:wght=300;400;500&display=swap" rel="stylesheet"/>
   <style>
     *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
@@ -35,7 +35,7 @@
       pointer-events: none;
       width: 100%;
       height: 100vh;
-      opacity: 0.45; /* Slightly increased for a clearer, more vibrant look */
+      opacity: 0.45;
       filter: saturate(1.05) contrast(1.02);
     }
     
@@ -57,7 +57,6 @@
       position: fixed;
       inset: 0;
       z-index: 1;
-      /* Balanced premium gradient overlay for high text contrast without blurring the photo */
       background: linear-gradient(to bottom, rgba(6,2,10,0.4) 0%, rgba(6,2,10,0.75) 50%, rgba(6,2,10,0.5) 100%);
       pointer-events: none;
     }
@@ -423,7 +422,7 @@
       border: 1px solid rgba(245,200,66,0.3);
       border-radius: 28px;
       padding: 3rem;
-      max-width: 460px;
+      max-width: 480px;
       text-align: center;
       box-shadow: 0 35px 80px rgba(0,0,0,0.6);
       animation: popIn 0.4s cubic-bezier(0.34,1.56,0.64,1);
@@ -471,9 +470,9 @@
 
   <section class="hero">
     <div class="cake-wrap" onclick="handleInteractiveTrigger()">🎂</div>
-    <p class="hero-label">Cheers to another beautiful year</p>
-    <h1 class="hero-name" id="display-name">Sakthi</h1>
-    <p class="hero-sub">Wishing you a wonderful day filled with joy & laughter.</p>
+    <p class="hero-label">Cheers to 28 beautiful years</p>
+    <h1 class="hero-name" id="display-name">Alagii</h1>
+    <p class="hero-sub">Empowered, gorgeous, and carving her own perfect path.</p>
     <div class="scroll-hint">
       <span>Scroll Down</span>
       <div class="arrow"></div>
@@ -483,23 +482,23 @@
   <div class="divider">✦ ✦ ✦</div>
 
   <section class="wishes">
-    <p class="section-eyebrow">From the Heart</p>
-    <h2 class="section-title">Special Birthday Wishes</h2>
+    <p class="section-eyebrow">A Note of Strength & Grace</p>
+    <h2 class="section-title">Happy 28th Birthday</h2>
     
     <div class="wish-card">
-      <p class="wish-text">May this year bring you endless opportunities, unshakeable happiness, and may all your deepest dreams transform into reality. Keep shining bright!</p>
+      <p class="wish-text">"At 28, life isn't about rushing to meet a standard script or societal expectations. You are blooming beautifully on your own timeline. Let this year be a declaration of self-love, joy, and profound inner peace."</p>
     </div>
 
     <div class="wish-card">
-      <p class="wish-text">To someone who brings so much light into the world—may your day be as wonderfully unique and brilliant as your spirit is.</p>
+      <p class="wish-text">"To an incredible woman navigating every pressure, expectation, and challenge with unmatched poise: your worth is defined entirely by the fire in your soul, your soft heart, and your dreams—never by a relationship status. Keep standing tall."</p>
     </div>
   </section>
 
   <section class="balloons">
     <div class="balloon" style="--sd: 2.5s;" onclick="popBalloon(this, '🎈')">🎈</div>
-    <div class="balloon" style="--sd: 3.5s;" onclick="popBalloon(this, '✨')">🦄</div>
-    <div class="balloon" style="--sd: 2.8s;" onclick="popBalloon(this, '💖')">🎉</div>
-    <div class="balloon" style="--sd: 3.2s;" onclick="popBalloon(this, '🎁')">🥳</div>
+    <div class="balloon" style="--sd: 3.5s;" onclick="popBalloon(this, '👑')">👑</div>
+    <div class="balloon" style="--sd: 2.8s;" onclick="popBalloon(this, '💖')">💖</div>
+    <div class="balloon" style="--sd: 3.2s;" onclick="popBalloon(this, '✨')">✨</div>
   </section>
 
   <section class="counter-section">
@@ -522,8 +521,8 @@
       </div>
     </div>
 
-    <h2 class="finale-title">Have an Awesome Blast!</h2>
-    <p class="finale-sub">Let's make this chapter the best one yet.</p>
+    <h2 class="finale-title">Own Your Journey</h2>
+    <p class="finale-sub">Write this next chapter entirely on your terms.</p>
     <button class="cta-btn" id="celebrate-btn" onclick="triggerCelebration()" disabled>Waiting for the Big Day... ⏳</button>
   </section>
 
@@ -538,11 +537,11 @@
 
   <script>
     // ── SECURITY GATEWAY ──
-    const CORRECT_PASSWORD = "Sakthi2205";
+    const CORRECT_PASSWORD = "Alagii@1607";
     let countdownFinished = false;
     
     function checkGatekeeper() {
-      let userInput = prompt("Please enter the password to view Sakthi's Birthday celebration:");
+      let userInput = prompt("Please enter the password to view Alagii's Birthday celebration:");
       if (userInput === CORRECT_PASSWORD) {
         document.body.style.display = "block";
       } else {
@@ -582,8 +581,8 @@
       }
       showPopup(
         '❤️', 
-        'Happy Birthday to my Sweet Sister, Sakthi!', 
-        'To the most wonderful sister in the universe—you bring so much light and laughter into our lives. May this year hold endless magical moments, boundless love, and the fulfillment of all your beautiful dreams! Stay blessed, keep smiling, and have an absolute blast today! 🎉✨'
+        'Happy 28th Birthday, Alagii!', 
+        'To a magnificent woman who handles life’s pressures with sheer brilliance—never let societal noise overshadow your worth. May this year hold magical growth, unshakeable self-confidence, peace, and the absolute joy of knowing you are exactly where you are meant to be. Have a magnificent blast today! 🎉✨'
       );
     }
 
@@ -598,7 +597,7 @@
         if (countdownFinished) {
           triggerCelebration();
         } else {
-          showPopup('🎂', 'Make a Wish!', 'The candle has been blown successfully! The main celebration unlocks when the timer hits zero!');
+          showPopup('🎂', 'Make a Wish!', 'The candle has been blown successfully! Your special day is almost here—the celebration unlocks when the timer hits zero!');
         }
       }
     }
@@ -685,56 +684,18 @@
       createConfetti();
       if (!isCelebrating) { isCelebrating = true; updateConfetti(); }
       setTimeout(() => {
-        showPopup(gift, 'Surprise unlocked!', 'You unlocked a bundle of pure happiness and good vibes for your special day!');
+        let msg = '';
+        if (gift === '👑') {
+          msg = 'Never let societal expectations dim your crown. You are the ruler of your own destiny!';
+        } else if (gift === '✨') {
+          msg = 'Your timeline is custom-made, magical, and entirely unique to you. Bloom on your own terms!';
+        } else {
+          msg = 'Unlocking a beautiful package of laughter, love, and sweet surprises just for you!';
+        }
+        showPopup(gift, 'Surprise unlocked!', msg);
         element.remove();
       }, 300);
     }
 
     function showPopup(emoji, title, message) {
-      document.getElementById('popup-emoji').innerText = emoji;
-      document.getElementById('popup-title').innerText = title;
-      document.getElementById('popup-msg').innerText = message;
-      document.getElementById('popup').classList.add('show');
-    }
-
-    function closePopup() {
-      document.getElementById('popup').classList.remove('show');
-    }
-
-    // ── TARGET COUNTDOWN TIME ENGINE (May 22, 2026) ──
-    const targetDate = new Date("May 22, 2026 00:00:00").getTime(); 
-    const ctaButton = document.getElementById('celebrate-btn');
-
-    function updateCountdown() {
-      const now = new Date().getTime();
-      const diff = targetDate - now;
-      
-      if (diff <= 0) {
-        document.getElementById('days').innerText = "00";
-        document.getElementById('hours').innerText = "00";
-        document.getElementById('mins').innerText = "00";
-        document.getElementById('secs').innerText = "00";
-        
-        if (!countdownFinished) {
-          countdownFinished = true;
-          ctaButton.removeAttribute('disabled');
-          ctaButton.innerText = "Celebrate Now ✨";
-        }
-        return;
-      }
-
-      const d = Math.floor(diff / (1000 * 60 * 60 * 24));
-      const h = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
-      const m = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
-      const s = Math.floor((diff % (1000 * 60)) / 1000);
-
-      document.getElementById('days').innerText = String(d).padStart(2, '0');
-      document.getElementById('hours').innerText = String(h).padStart(2, '0');
-      document.getElementById('mins').innerText = String(m).padStart(2, '0');
-      document.getElementById('secs').innerText = String(s).padStart(2, '0');
-    }
-    setInterval(updateCountdown, 1000);
-    updateCountdown();
-  </script>
-</body>
-</html>
+      document.
